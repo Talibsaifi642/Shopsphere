@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # The General Co. — Simple E-commerce Store
 
 A small full-stack e-commerce demo: product catalog, product detail pages,
@@ -101,3 +102,6 @@ and worth knowing about if you extend it:
   immediately for demo purposes.
 - The JWT secret in `.env.example` is a placeholder — generate a real
   random string for any non-local deployment.
+=======
+# Shopsphere
+>>>>>>> 26e74bfa530fdd11cc04d12e8ca088798b7b1544
