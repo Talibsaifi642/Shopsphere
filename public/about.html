@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover ShopSphere — your online shopping destination.">
+  <title>About Us — ShopSphere</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+
+  <style>
+    .about-hero {
+      padding: 75px 7%;
+      background: var(--brut-yellow);
+      border-bottom: 3px solid var(--ink);
+    }
+
+    .about-tag {
+      display: inline-block;
+      padding: 9px 15px;
+      background: var(--ink);
+      color: white;
+      font-family: 'Space Mono', monospace;
+      font-size: 12px;
+      font-weight: bold;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+    }
+
+    .about-hero h1 {
+      font-size: clamp(48px, 8vw, 100px);
+      line-height: .95;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin: 0 0 25px;
+      letter-spacing: -4px;
+    }
+
+    .about-hero h1 span {
+      color: var(--brut-orange);
+    }
+
+    .about-hero p {
+      max-width: 650px;
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    .about-container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 65px 7%;
+    }
+
+    .about-heading {
+      font-size: clamp(32px, 5vw, 55px);
+      text-transform: uppercase;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .about-description {
+      font-size: 16px;
+      line-height: 1.9;
+      max-width: 750px;
+      color: var(--ink-soft);
+    }
+
+    .about-story {
+      background: white;
+      border: 3px solid var(--ink);
+      padding: 35px;
+      box-shadow: 8px 8px 0 var(--ink);
+      margin-top: 25px;
+    }
+
+    .about-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 35px;
+    }
+
+    .about-card {
+      padding: 30px 24px;
+      border: 3px solid var(--ink);
+      box-shadow: 6px 6px 0 var(--ink);
+      min-height: 210px;
+    }
+
+    .about-card:nth-child(1) {
+      background: var(--brut-pink);
+    }
+
+    .about-card:nth-child(2) {
+      background: var(--brut-blue);
+      color: white;
+    }
+
+    .about-card:nth-child(3) {
+      background: var(--brut-green);
+    }
+
+    .about-card .number {
+      font-family: 'Space Mono', monospace;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .about-card h3 {
+      font-size: 25px;
+      text-transform: uppercase;
+      margin: 25px 0 12px;
+    }
+
+    .about-card p {
+      line-height: 1.7;
+      font-size: 14px;
+    }
+
+    .about-banner {
+      background: var(--brut-orange);
+      border-top: 3px solid var(--ink);
+      border-bottom: 3px solid var(--ink);
+      padding: 65px 7%;
+      text-align: center;
+    }
+
+    .about-banner h2 {
+      font-size: clamp(35px, 6vw, 65px);
+      text-transform: uppercase;
+      font-weight: 800;
+      margin: 0 0 18px;
+    }
+
+    .about-banner p {
+      font-size: 17px;
+      line-height: 1.8;
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .about-cta {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 15px 25px;
+      background: var(--ink);
+      color: white;
+      border: 2px solid var(--ink);
+      text-decoration: none;
+      font-weight: bold;
+      text-transform: uppercase;
+      box-shadow: 5px 5px 0 white;
+    }
+
+    .about-cta:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 7px 7px 0 white;
+    }
+
+    @media (max-width: 750px) {
+      .about-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .about-hero {
+        padding: 55px 6%;
+      }
+
+      .about-container {
+        padding: 45px 6%;
+      }
+
+      .about-hero h1 {
+        letter-spacing: -2px;
+      }
+
+      .about-story {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/index.html" class="wordmark">
+        <span>SHOP</span>SPHERE
+      </a>
+
+      <nav class="main-nav" id="nav-auth-slot"></nav>
+
+      <a href="/cart.html" class="cart-link">
+        🛒 Cart
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- YELLOW TICKER -->
+  <div class="ticker-bar">
+    <div class="ticker-track">
+      <span>WELCOME TO SHOPSPHERE</span>
+      <span class="star">★</span>
+      <span>SHOP SMART. LIVE BETTER.</span>
+      <span class="star">★</span>
+      <span>YOUR STYLE YOUR CHOICE</span>
+      <span class="star">★</span>
+      <span>WELCOME TO SHOPSPHERE</span>
+      <span class="star">★</span>
+      <span>SHOP SMART. LIVE BETTER.</span>
+      <span class="star">★</span>
+      <span>YOUR STYLE YOUR CHOICE</span>
+      <span class="star">★</span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="about-hero">
+    <span class="about-tag">WHO WE ARE</span>
+
+    <h1>
+      SHOP<span>SPHERE.</span><br>
+      SHOP SMART.
+    </h1>
+
+    <p>
+      Welcome to ShopSphere — your online shopping destination.
+      Discover a world of products, explore new styles and enjoy
+      a simple and convenient shopping experience.
+    </p>
+  </section>
+
+  <!-- OUR STORY -->
+  <section class="about-container">
+    <h2 class="about-heading">OUR STORY.</h2>
+
+    <div class="about-story">
+      <p class="about-description">
+        ShopSphere is an online shopping platform designed to make
+        shopping simple, convenient and enjoyable. Our goal is to
+        bring different categories of products together in one
+        place so customers can explore and shop with ease.
+      </p>
+
+      <p class="about-description">
+        From electronics and fashion to home essentials, ShopSphere
+        offers easy product browsing, wishlist features, shopping
+        carts and order management in one convenient platform.
+      </p>
+    </div>
+  </section>
+
+  <!-- OUR VALUES -->
+  <section class="about-container">
+    <h2 class="about-heading">WHAT WE STAND FOR.</h2>
+
+    <p class="about-description">
+      We believe online shopping should be simple, accessible and
+      enjoyable for everyone.
+    </p>
+
+    <div class="about-cards">
+
+      <div class="about-card">
+        <span class="number">01 / VARIETY</span>
+        <h3>More Choices</h3>
+        <p>
+          Explore different products and categories in one
+          convenient shopping destination.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <span class="number">02 / SIMPLICITY</span>
+        <h3>Easy Shopping</h3>
+        <p>
+          Browse products, add favourites to your wishlist
+          and manage your cart with ease.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <span class="number">03 / EXPERIENCE</span>
+        <h3>Customer First</h3>
+        <p>
+          We focus on making your shopping journey
+          smooth, simple and convenient.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="about-banner">
+    <h2>READY TO EXPLORE?</h2>
+
+    <p>
+      Your next favourite product might be just one click away.
+      Start exploring our collection today!
+    </p>
+
+    <a href="/index.html" class="about-cta">
+      START SHOPPING →
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    © ShopSphere — Shop Smart. Live Better. All rights reserved.
+  </footer>
+
+  <script src="/js/app.js"></script>
+
+</body>
+</html>

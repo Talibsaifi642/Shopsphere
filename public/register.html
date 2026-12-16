@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create your General Co. account.">
+  <title>Sign up — The General Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/index.html" class="wordmark"><span>GEN</span> .CO</a>
+      <nav class="main-nav" id="nav-auth-slot"></nav>
+      <a href="/cart.html" class="cart-link">🛒 Cart <span class="cart-count" data-cart-count>0</span></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="form-card">
+      <h1>Create Account</h1>
+      <p class="sub">Join the community. It takes 30 seconds.</p>
+      <div id="form-error" class="form-error"></div>
+      <form id="register-form">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" required autocomplete="name" placeholder="Jane Smith">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" required autocomplete="email" placeholder="you@example.com">
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" type="password" required minlength="6" autocomplete="new-password" placeholder="Min 6 characters">
+        </div>
+        <button class="btn btn-primary btn-block" type="submit" id="submit-btn">Sign up →</button>
+      </form>
+      <p class="form-foot">Already have an account? <a href="/login.html">Log in</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">© The General Co. — All goods raw. All rights reserved.</footer>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/auth.js" data-mode="register"></script>
+</body>
+</html>

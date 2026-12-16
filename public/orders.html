@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="View your past orders.">
+  <title>Your orders — The General Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/index.html" class="wordmark"><span>GEN</span> .CO</a>
+      <nav class="main-nav" id="nav-auth-slot"></nav>
+      <a href="/cart.html" class="cart-link">🛒 Cart <span class="cart-count" data-cart-count>0</span></a>
+    </div>
+  </header>
+
+  <main style="max-width: 700px;">
+    <div class="hero" style="border-bottom:none; margin-bottom: 20px; padding: 20px 0 12px;">
+      <div><h1 style="font-size: 32px;">Your Orders</h1></div>
+    </div>
+    <div id="orders-wrap">
+      <p class="loading-note">Pulling your order history…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">© The General Co. — All goods raw. All rights reserved.</footer>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/orders.js"></script>
+</body>
+</html>

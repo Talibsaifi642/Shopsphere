@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Log in to your General Co. account.">
+  <title>Log in — The General Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/index.html" class="wordmark"><span>GEN</span> .CO</a>
+      <nav class="main-nav" id="nav-auth-slot"></nav>
+      <a href="/cart.html" class="cart-link">🛒 Cart <span class="cart-count" data-cart-count>0</span></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="form-card">
+      <h1>Log in</h1>
+      <p class="sub">Access your account to check out and track orders.</p>
+      <div id="form-error" class="form-error"></div>
+      <form id="login-form">
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" required autocomplete="email" placeholder="you@example.com">
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" type="password" required autocomplete="current-password" placeholder="Your password">
+        </div>
+        <button class="btn btn-primary btn-block" type="submit" id="submit-btn">Log in →</button>
+      </form>
+      <p class="form-foot">No account yet? <a href="/register.html">Create one</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">© The General Co. — All goods raw. All rights reserved.</footer>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/auth.js" data-mode="login"></script>
+</body>
+</html>
